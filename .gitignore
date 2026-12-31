@@ -221,3 +221,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# SuomiAppi
+docs/reference/generated/
+experiments/android_test/storage/

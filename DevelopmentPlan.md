@@ -3,7 +3,7 @@
 This app is a vocabulary training app, based on the previous [version](https://github.com/halmosb/SuomiApp) v1.0.0, but completely rewritten and new with new functions. The goal of the app to practice vocabulary lists with many different learning modes: flashcards, writing, listening (this mode is general so all languages can be practiced). Also, for Finnish there are new modes where some words are missing from a text and they have to be written to the correct from based on hints and an essay writing helping mode.
 
 # Software engineering practices
-The usual development practices will be followed: documentation building with sphinx, running the pytest unit tests automatically on Github CI/CD, also pre-commit hooks for linting, typing, formatting, docstrings..., also code coverage calculation on CI/CD. They follow similar configurations as https://github.com/halmosb/docker-builder 
+The usual development practices will be followed: documentation building with sphinx, running the pytest unit tests automatically on Github CI/CD, also pre-commit hooks for linting, typing, formatting, docstrings..., also code coverage calculation on CI/CD. They follow similar configurations as https://github.com/halmosb/docker-builder
 The package should be pip installable and uv will be used for package management.
 
 # General comments

@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=77", "setuptools-scm>=8"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "suomiappi"
+description = "Vocabulary training app with flashcards, writing and listening."
+readme = "README.md"
+requires-python = ">=3.13"
+license = "GPL-3.0-only"
+license-files = ["LICENSE"]
+authors = [{ name = "Balázs Paszkál Halmos" }]
+dependencies = []
+# The version comes from the latest git tag
+dynamic = ["version"]
+
+[dependency-groups]
+dev = ["coverage-badge", "mypy", "pre-commit", "pytest", "pytest-cov", "ruff", "setuptools"]
+docs = ["myst-parser", "numpydoc", "pydata-sphinx-theme", "sphinx>=7"]
+
+[tool.setuptools_scm]
+version_scheme = "no-guess-dev"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = ["-v", "--strict-markers"]
+
+[tool.coverage.run]
+source = ["suomiappi"]
+
+[tool.ruff]
+line-length = 88
+target-version = "py313"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "D", "B", "UP"]
+
+[tool.ruff.lint.pydocstyle]
+convention = "numpy"
+
+[tool.mypy]
+python_version = "3.13"
+strict = true
+files = ["src", "tests"]
